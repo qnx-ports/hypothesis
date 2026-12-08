@@ -17,8 +17,7 @@ checksum = "460fbee9c2c2f33933d720630a6a0bac33ba7053db5344fac858d4b8952d77d5"
 [[package]]
 name = "getrandom"
 version = "0.3.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "899def5c37c4fd7b2664648c28120ecec138e4d395b459e5ca34f9cce2dd77fd"
+source = "git+https://github.com/qnx-ports/getrandom-rs?branch=qnx-0.3.4#e29b9a6b8227f34d5ca511d74ff9881f667f26e2"
 dependencies = [
  "cfg-if",
  "libc",
@@ -54,9 +53,8 @@ dependencies = [
 
 [[package]]
 name = "libc"
-version = "0.2.186"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "68ab91017fe16c622486840e4c83c9a37afeff978bd239b5293d61ece587de66"
+version = "0.2.190"
+source = "git+https://github.com/qnx-ports/libc-rs?branch=qnx-0.2.190#0a64510a034d7e91e7fa53deb27d198b10844078"
 
 [[package]]
 name = "once_cell"
@@ -214,8 +212,7 @@ dependencies = [
 [[package]]
 name = "target-lexicon"
 version = "0.13.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "adb6935a6f5c20170eeceb1a3835a49e12e19d792f6dd344ccc76a985ca5a6ca"
+source = "git+https://github.com/qnx-ports/target-lexicon?branch=qnx-0.13.5#c187b2988dde31b3aad13985f482335f6f4f8968"
 
 [[package]]
 name = "unicode-ident"

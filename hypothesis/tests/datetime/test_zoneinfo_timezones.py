@@ -208,7 +208,7 @@ def test_timezone_keys_argument_validation(kwargs):
 
 
 @pytest.mark.xfail(strict=False, reason="newly failing on GitHub Actions")
-@pytest.mark.skipif(platform.system() != "Linux", reason="platform-specific")
+@pytest.mark.skipif(platform.system() not in ("Linux", "QNX"), reason="platform-specific")
 def test_can_generate_prefixes_if_allowed_and_available():
     """
     This is actually kinda fiddly: we may generate timezone keys with the

@@ -30,3 +30,8 @@ codegen-units = 1
 # don't want to do this until we're finished with the transition,
 # and maybe not even then.
 strip = false
+
+[patch.crates-io]
+libc = { git = "https://github.com/qnx-ports/libc-rs", branch = "qnx-0.2.190" }
+target-lexicon = { git = "https://github.com/qnx-ports/target-lexicon.git", branch = "qnx-0.13.5" }
+getrandom = { git = "https://github.com/qnx-ports/getrandom-rs", branch = "qnx-0.3.4" }
